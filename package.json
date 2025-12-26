@@ -1,0 +1,19 @@
+{
+  "name": "socket.io-chat-example",
+  "version": "1.0.0",
+  "description": "socket.io chat application example ",
+  "license": "ISC",
+  "author": "gurupreet",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "html": "^1.0.0",
+    "http": "^0.0.1-security",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.3"
+  }
+}
